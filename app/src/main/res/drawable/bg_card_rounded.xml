@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Gradasi lembut agar serasi dengan background -->
+    <gradient
+        android:type="linear"
+        android:startColor="#1C236B"
+    android:centerColor="#2E3A8C"
+    android:endColor="#97A3E0"
+    android:angle="225" />
+
+    <!-- Border lembut mengikuti warna gradient -->
+    <stroke
+        android:width="2dp"
+        android:color="#97A3E0" />
+
+    <!-- Sudut membulat lembut -->
+    <corners android:radius="25dp" />
+
+    <!-- Padding dalam -->
+    <padding
+        android:left="12dp"
+        android:right="12dp"
+        android:top="12dp"
+        android:bottom="12dp" />
+
+</shape>

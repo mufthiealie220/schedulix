@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green_wood">#99CC00</color>"
+    <color name="purple_500">#620f80</color>"
+
+    <color name="blue_primary">#4FC3F7</color>
+    <color name="blue_light">#81D4FA</color>
+    <color name="blue_deep">#0288D1</color>
+    <color name="white_soft">#F9FBFF</color>
+    <color name="black_transparent">#66000000</color>
+
+    <color name="blue_light2">#4DA3FF</color>
+    <color name="blue_soft">#9CC7F5</color>
+    <color name="blue_bg_light">#D7EAFD</color>
+    <color name="text_dark">#222222</color>
+    <color name="text_light">#666666</color>
+    <color name="blue_purple">#13154a</color>
+
+</resources>

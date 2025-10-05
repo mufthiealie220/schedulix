@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <solid android:color="#40FFFFFF" /> <!-- 25% putih transparan -->
+    <stroke
+        android:width="1dp"
+        android:color="#60FFFFFF" /> <!-- garis tipis lembut -->
+    <corners android:radius="16dp"/>
+</shape>
